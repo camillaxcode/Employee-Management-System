@@ -1,0 +1,45 @@
+﻿@model IEnumerable<Deliverable_3___CodeLinkSolutions.Models.Employee>
+@{
+    ViewData["Title"] = "Employee List";
+}
+
+<h2 class="mb-3">Employees</h2>
+
+<p>
+    <!-- Link to create a new employee -->
+    <a asp-action="Create" class="btn btn-success">Add New Employee</a>
+    <!-- Logout button for admin -->
+    <a asp-controller="Auth" asp-action="Logout" class="btn btn-secondary">Logout</a>
+</p>
+
+<!-- Table displaying employee data -->
+<table class="table table-bordered table-striped mt-3">
+    <thead class="table-light">
+        <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Job Title</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var e in Model)
+        {
+            <tr>
+                <!-- Display employee details -->
+                <td>@e.EmployeeId</td>
+                <td>@e.FullName</td>
+                <td>@e.EmailAddress</td>
+                <td>@e.JobTitle</td>
+                <td>@e.Department</td>
+                <td>
+                    <!-- Edit and Delete action buttons -->
+                    <a asp-action="Edit" asp-route-id="@e.EmployeeId" class="btn btn-sm btn-primary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@e.EmployeeId" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

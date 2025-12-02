@@ -1,0 +1,33 @@
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\appsettings.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.staticwebassets.runtime.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.staticwebassets.endpoints.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.exe
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.deps.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.runtimeconfig.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.dll
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\bin\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.pdb
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.AssemblyInfo.cs
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.RazorAssemblyInfo.cache
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.RazorAssemblyInfo.cs
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\scopedcss\bundle\Deliverable 3 - CodeLinkSolutions.styles.css
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\scopedcss\projectbundle\Deliverable 3 - CodeLinkSolutions.bundle.scp.css
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.dll
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\refint\Deliverable 3 - CodeLinkSolutions.dll
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.pdb
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\Deliverable 3 - CodeLinkSolutions.genruntimeconfig.cache
+C:\Users\USER\source\repos\Deliverable 3 - CodeLinkSolutions\Deliverable 3 - CodeLinkSolutions\obj\Debug\net8.0\ref\Deliverable 3 - CodeLinkSolutions.dll

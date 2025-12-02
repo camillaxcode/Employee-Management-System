@@ -1,0 +1,28 @@
+﻿@model Deliverable_3___CodeLinkSolutions.Models.Employee
+@{
+    ViewData["Title"] = "Add Employee";
+}
+
+<h2 class="mb-3">Add Employee</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input asp-for="FullName" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input asp-for="EmailAddress" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Job Title</label>
+        <input asp-for="JobTitle" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Department</label>
+        <input asp-for="Department" class="form-control" />
+    </div>
+    <!-- New employee is craeted -->
+    <button type="submit" class="btn btn-success">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

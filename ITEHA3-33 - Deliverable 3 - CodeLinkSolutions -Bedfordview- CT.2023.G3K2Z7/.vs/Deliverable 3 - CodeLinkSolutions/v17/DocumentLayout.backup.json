@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\models\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\models\\adminuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|c:\\users\\user\\source\\repos\\deliverable 3 - codelinksolutions\\deliverable 3 - codelinksolutions\\attributes\\adminauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F842EE6-2673-4713-A595-2EDFA87E2BBC}|Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions.csproj|solutionrelative:deliverable 3 - codelinksolutions\\attributes\\adminauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:44:52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:49:26.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:49:02.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:50:07.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:50:33.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Program.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Program.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:06:07.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Models\\Employee.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:34:02.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminUser.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Models\\AdminUser.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Models\\AdminUser.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Models\\AdminUser.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Models\\AdminUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:34:22.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAIwEEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:39:59.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:39:31.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T08:48:35.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T04:29:55.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvyAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T04:27:49.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Attributes\\AdminAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "Deliverable 3 - CodeLinkSolutions\\Attributes\\AdminAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Deliverable 3 - CodeLinkSolutions\\Deliverable 3 - CodeLinkSolutions\\Attributes\\AdminAuthorizeAttribute.cs",
+              "RelativeToolTip": "Deliverable 3 - CodeLinkSolutions\\Attributes\\AdminAuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T08:53:25.269Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

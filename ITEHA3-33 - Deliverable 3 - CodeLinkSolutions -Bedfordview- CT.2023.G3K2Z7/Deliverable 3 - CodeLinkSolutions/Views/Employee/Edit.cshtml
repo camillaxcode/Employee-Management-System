@@ -1,0 +1,31 @@
+﻿@model Deliverable_3___CodeLinkSolutions.Models.Employee
+@{
+    ViewData["Title"] = "Edit Employee";
+}
+
+<h2 class="mb-3">Edit Employee</h2>
+
+<form asp-action="Edit" method="post">
+    <input asp-for="EmployeeId" type="hidden" />
+
+    <div class="mb-3">
+        <!-- Data that are allowed to be edited -->
+        <label class="form-label">Full Name</label>
+        <input asp-for="FullName" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input asp-for="EmailAddress" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Job Title</label>
+        <input asp-for="JobTitle" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Department</label>
+        <input asp-for="Department" class="form-control" />
+    </div>
+    <!-- Employee information is updated-->
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

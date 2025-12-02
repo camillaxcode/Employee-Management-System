@@ -1,0 +1,16 @@
+﻿@model Deliverable_3___CodeLinkSolutions.Models.Employee
+@{
+    ViewData["Title"] = "Delete Employee";
+}
+
+<h2 class="mb-3">Delete Employee</h2>
+
+<div class="alert alert-warning">
+    <p>Are you sure you want to delete <strong>@Model.FullName</strong>?</p>
+</div>
+<!-- Employee's data is deleted -->
+<form asp-action="Delete" method="post">
+    <input asp-for="EmployeeId" type="hidden" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
